@@ -20,3 +20,22 @@ while N>0:
     sum=sum+digit
     N=N//10
 print(sum)
+
+#matrix input if given one by one
+n1=int(input())
+m1=int(input())
+matrix2=[]
+for i in range(n1):
+  row =[]
+  for j in range(m1):
+    ele=int(input())
+    row.append(ele)
+  matrix2.append(row)
+print(matrix2)
+
+# sum of elemets in 2D matix
+total=0
+for i in range(n):
+  for j in range(m):
+    total =total+matrix[i][j]
+print(total)
